@@ -228,7 +228,10 @@ class _InfoField extends StatelessWidget {
             decoration: InputDecoration(
               prefixIcon: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 14),
-                child: FaIcon(icon, color: AppColors.neonGreen, size: 14),
+                child: Center(
+                  widthFactor: 1,
+                  child: FaIcon(icon, color: AppColors.neonGreen, size: 14),
+                ),
               ),
               prefixIconConstraints:
                   const BoxConstraints(minWidth: 44, minHeight: 44),

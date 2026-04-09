@@ -78,7 +78,7 @@ class AiHeroCard extends StatelessWidget {
               color: AppColors.background,
               borderRadius: BorderRadius.circular(14),
               border: Border.all(
-                color: AppColors.neonGreen.withOpacity(0.30),
+                color: const Color.fromRGBO(46, 204, 113, 0.30),
               ),
             ),
             child: Row(
@@ -93,7 +93,7 @@ class AiHeroCard extends StatelessWidget {
                   child: Text(
                     'Find a court, ask anything...',
                     style: GoogleFonts.inter(
-                      color: AppColors.textSecondary.withOpacity(0.7),
+                      color: const Color.fromRGBO(158, 158, 158, 0.7),
                       fontSize: 14,
                     ),
                   ),
@@ -117,34 +117,6 @@ class AiHeroCard extends StatelessWidget {
             ),
           ),
         ],
-      ),
-    );
-  }
-}
-
-// ─── Local pill badge ─────────────────────────────────────────────────────────
-
-class _PillBadge extends StatelessWidget {
-  const _PillBadge({required this.label});
-  final String label;
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-      decoration: BoxDecoration(
-        color: AppColors.neonGreen.withOpacity(0.15),
-        borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: AppColors.neonGreen.withOpacity(0.40)),
-      ),
-      child: Text(
-        label,
-        style: GoogleFonts.inter(
-          color: AppColors.neonGreen,
-          fontSize: 10,
-          fontWeight: FontWeight.w700,
-          letterSpacing: 1.2,
-        ),
       ),
     );
   }
