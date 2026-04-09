@@ -30,7 +30,7 @@ class _splashScreenState extends State<splashScreen> {
         height: double.infinity,
         width: double.infinity,
         decoration: BoxDecoration(
-          color: Color.fromARGB(255, 18, 37, 83),
+          color: Color(0xFF122553),
         ),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,

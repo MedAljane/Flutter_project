@@ -1,3 +1,4 @@
+import 'package:firstapp/Screens/main_shell.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/gestures.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -97,7 +98,12 @@ class _loginScreenState extends State<loginScreen> {
               // Login button
               _greenButton(
                 label: 'LOGIN',
-                onTap: () {},
+                onTap: () => Navigator.pushReplacement(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => const MainShell(),
+                  ),
+                ),
               ),
               const SizedBox(height: 19),
 
