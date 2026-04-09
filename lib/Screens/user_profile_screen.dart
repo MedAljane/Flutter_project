@@ -47,7 +47,7 @@ class UserProfileScreen extends StatelessWidget {
                         CircleAvatar(
                           radius: 50,
                           backgroundColor:
-                              AppColors.neonGreen.withOpacity(0.15),
+                              const Color.fromRGBO(46, 204, 113, 0.15),
                           child: Text(
                             user.avatarInitials,
                             style: GoogleFonts.montserrat(

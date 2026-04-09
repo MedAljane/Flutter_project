@@ -191,7 +191,7 @@ class _Header extends StatelessWidget {
         // ── Profile Avatar ──────────────────────────────────────────────────
         CircleAvatar(
           radius: 26,
-          backgroundColor: AppColors.neonGreen.withOpacity(0.12),
+          backgroundColor: const Color.fromRGBO(46, 204, 113, 0.12),
           child: Text(
             user.avatarInitials,
             style: GoogleFonts.montserrat(
@@ -291,14 +291,14 @@ class _PillBadge extends StatelessWidget {
     return Container(
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
       decoration: BoxDecoration(
-        color: AppColors.neonGreen.withOpacity(0.15),
+        color: const Color.fromRGBO(46, 204, 113, 0.15),
         borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: AppColors.neonGreen.withOpacity(0.40)),
+        border: Border.all(color: const Color.fromRGBO(46, 204, 113, 0.40)),
       ),
       child: Text(
         label,
         style: GoogleFonts.inter(
-          color: AppColors.neonGreen,
+          color: const Color.fromRGBO(46, 204, 113, 1.0),
           fontSize: 10,
           fontWeight: FontWeight.w700,
           letterSpacing: 1.2,
@@ -413,15 +413,15 @@ class _UpcomingMatchCard extends StatelessWidget {
         boxShadow: [
           BoxShadow(
             color: glow
-                ? AppColors.neonGreen.withOpacity(0.30)
-                : Colors.black.withOpacity(0.25),
+                ? const Color.fromRGBO(46, 204, 113, 0.30)
+                : const Color.fromRGBO(0, 0, 0, 0.25),
             blurRadius: glow ? 28 : 14,
             spreadRadius: glow ? 2 : 0,
             offset: const Offset(0, 4),
           ),
         ],
         border: glow
-            ? Border.all(color: AppColors.neonGreen.withOpacity(0.55))
+            ? Border.all(color: const Color.fromRGBO(46, 204, 113, 0.55))
             : Border.all(color: AppColors.divider),
       ),
       child: Column(
@@ -580,7 +580,7 @@ class _CourtCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(16),
         boxShadow: [
           BoxShadow(
-            color: Colors.black.withOpacity(0.25),
+            color: const Color.fromRGBO(0, 0, 0, 0.25),
             blurRadius: 10,
             offset: const Offset(0, 4),
           ),
@@ -617,7 +617,7 @@ class _CourtCard extends StatelessWidget {
                     child: Center(
                       child: FaIcon(
                         FontAwesomeIcons.imagePortrait,
-                        color: Colors.white.withOpacity(0.20),
+                        color: const Color.fromRGBO(255, 255, 255, 0.20),
                         size: 36,
                       ),
                     ),
@@ -631,7 +631,7 @@ class _CourtCard extends StatelessWidget {
                     padding:
                         const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
                     decoration: BoxDecoration(
-                      color: Colors.black.withOpacity(0.65),
+                      color: const Color.fromRGBO(0, 0, 0, 0.65),
                       borderRadius: BorderRadius.circular(8),
                     ),
                     child: Row(

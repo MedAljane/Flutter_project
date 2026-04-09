@@ -214,7 +214,7 @@ class _InfoField extends StatelessWidget {
             color: AppColors.surface,
             borderRadius: BorderRadius.circular(12),
             border: Border.all(
-              color: AppColors.neonGreen.withOpacity(0.35),
+              color: const Color.fromRGBO(46, 204, 113, 0.35),
             ),
           ),
           child: TextField(
